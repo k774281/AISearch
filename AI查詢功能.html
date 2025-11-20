@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-tw"><!-- InstanceBegin template="/Templates/layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- InstanceBeginEditable name="doctitle" -->
+<title>農業知識管理網絡系統</title>
+<!-- InstanceEndEditable -->
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/layout.css">
+	<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+</head>
+
+<body>
+	<header class="header">
+		<div class="header-top wrapper">
+			<div class="logo-wrap">
+				<a class="logo" href="#" title="農業知識管理網絡系統">
+					<h1>
+						<img src="images/logo.png" alt="農業知識管理網絡系統logo">
+						<!--<span></span>-->
+					</h1>
+				</a>
+			</div>
+			<ul class="user-wrap">
+        <li>
+          <button type="button" class="btn" title="搜尋" aria-haspopup="true" aria-expanded="false" data-boundary="window">
+            <img src="images/Ai.png" alt="">
+          </button>
+        </li>
+				<li class="dropdown">
+					<button type="button" class="btn dropdown-toggle" title="搜尋" id="dropdownMenuLink1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-boundary="window">
+						<img src="images/search.png" alt="搜尋">
+					</button>
+					<div class="dropdown-menu search-dropdown" aria-labelledby="dropdownMenuLink1">
+						<form id="head_search" method="post">
+							<div class="form-inline input-group">
+								<input type="text" name="keyword" class="form-control search-txt" placeholder="請輸入關鍵字" aria-describedby="button-addon">
+								<input type="hidden" name="t" value="search">
+								<div class="input-group-append" id="button-addon">
+									<button type="submit" class="btn btn-secondary search-btn">送出</button>
+									<a class="btn search-more" href="#" title="進階搜尋">進階搜尋</a>
+								</div>
+							</div>
+							<div class="form-check form-check-inline">
+								<input class="form-check-input" id="treeSearchA" type="checkbox" name="tree_search[]" value="A" checked>
+								<label class="form-check-label" for="treeSearchA">農業知識樹</label>
+							</div>
+							<div class="form-check form-check-inline">
+								<input class="form-check-input" id="treeSearchB" type="checkbox" name="tree_search[]" value="B" checked>
+								<label class="form-check-label" for="treeSearchB">單位知識樹</label>
+							</div>
+							<div class="form-check form-check-inline">
+								<input class="form-check-input" id="treeSearchC" type="checkbox" name="tree_search[]" value="C" checked>
+								<label class="form-check-label" for="treeSearchC">農業期刊</label>
+							</div>
+							<div class="form-check form-check-inline">
+								<input class="form-check-input" id="treeSearchD" type="checkbox" name="tree_search[]" value="D" checked>
+								<label class="form-check-label" for="treeSearchD">農科計畫</label>
+							</div>
+							<div class="form-check form-check-inline">
+								<input class="form-check-input" id="treeSearchE" type="checkbox" name="tree_search[]" value="E" checked>
+								<label class="form-check-label" for="treeSearchE">新聞</label>
+							</div>
+							<div class="form-check form-check-inline">
+								<input class="form-check-input" id="treeSearchF" type="checkbox" name="tree_search[]" value="F" checked>
+								<label class="form-check-label" for="treeSearchF">其他</label>
+							</div>
+						</form>
+					</div>
+				</li>
+				<li class="dropdown">
+					<button type="button" class="btn dropdown-toggle" title="工具列" id="dropdownMenuLink2" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-boundary="window">
+						<img src="images/tools.png" alt="工具列">
+					</button>
+					<div class="dropdown-menu" aria-labelledby="dropdownMenuLink2">
+						<a class="dropdown-item" href="#">新手上路</a>
+						<div class="dropdown-divider"></div>
+						<button class="dropdown-item treeMap" type="button" id="treeMapFolder">文件維護</button>
+						<button class="dropdown-item treeMap" type="button" id="treeMapCategory">知識庫分類</button>
+						<a class="dropdown-item" href="#">熱門關鍵字</a>
+					</div>
+				</li>
+				<li class="dropdown">
+					<button type="button" class="btn dropdown-toggle" title="權限測試" id="dropdownMenuLink3" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-boundary="window">
+						<div class="user_pic">
+							<img src="images/user.png" alt="權限測試">
+						</div>
+						<span>權限測試()</span>
+					</button>
+					<div class="dropdown-menu" aria-labelledby="dropdownMenuLink3">
+						<a class="dropdown-item" href="#">個人專區</a>
+						<a class="dropdown-item" href="#">登出</a>
+					</div>
+				</li>
+			</ul>
+		</div>
+		<nav class="header-menu">
+			<ul class="wrapper">
+								<li id="menu-item-1"><a href="#" title="首頁" class="">首頁</a></li>
+								<li id="menu-item-2"><a href="#" title="文件維護" class="">文件維護</a></li>
+								<li id="menu-item-3"><a href="#" title="知識庫分類" class="">知識庫分類</a></li>
+								<li id="menu-item-4"><a href="#" title="個人知識樹" class="">個人知識樹</a></li>
+								<li id="menu-item-5"><a href="#" title="圖書整合查詢" class="">圖書整合查詢</a></li>
+								<li id="menu-item-6"><a href="#" title="專家黃頁" class="">專家黃頁</a></li>
+								<li id="menu-item-8"><a href="#" title="報表" class="">報表</a></li>
+								<li id="menu-item-9"><a href="#" title="網路硬碟" class="">網路硬碟</a></li>
+							</ul>
+		</nav>
+	</header>
+
+	<!-- 上方區塊 -->
+				<section><div class="breadcrumbs"><ul class="breadcrumb-list"><li class="list"><a class="link" href="/index.php" title="首頁">首頁</a></li><li class="list"><span>AI進階搜尋</span></li></ul></div></section>
+				<!-- InstanceBeginEditable name="EditRegion2" -->
+				<main class="sitearticle">
+					<section class="section-body betaSearch_content">
+						<div class="titlebox flex01"><div class="leftbox"><h2 class="titletxt">AI進階搜尋</h2></div></div>
+						<div class="articlepara" style="padding-bottom:0;margin:1.5em 3% 0;">歡迎使用農業知識入口網進階搜尋服務，您可於下方欄位輸入您欲搜尋的內容，結果將以關聯度來為您呈現。</div>
+
+						<!-- 搜尋條件 -->
+						<form class="betaSearch_tool" name="advanced_form">
+							<!-- 搜尋框 -->
+							<div class="input_group"><input type="search" class="input" name="keyword" value="" placeholder="請輸入關鍵字"><input type="submit" class="btn_beta" value="　" style="background-image:url(images/search.png)"><input type="button" class="btn_google" value="查詢" onclick="javascript:location.href='search_wg.php'"></div>
+							<!-- 二次篩選
+							<div class="select_group" style=""><div class="select"><select name="theme"><option value="">所有單元類型</option><option value="subject_WS">農業主題館</option><option value="knowledge_question">農業知識家</option><option value="city_farming">都市農耕專區</option><option value="production_map">農漁生產地圖</option></select></div><div class="select"><select name="category"><option value="">不限資料類型</option><option value="3">文章</option></select></div><div class="select date_group jq_slidetoggleGroup"><button type="button" class="jq_slidetogglBtn">不限時間</button><div class="jq_slidetoggleContent"><div class="date_content"><div class="item_list"><label class="item"><input type="date" name="date1" value=""></label><label class="item"><input type="date" name="date2" value=""></label></div><input type="submit" value="清除"><input type="submit" value="送出"></div></div></div></div>
+							-->
+							<input type="hidden" name="page" value="">
+							<input type="hidden" name="second" value="">
+						</form>
+            <!-- 
+						
+25
+10
+30
+
+SH
+
+新
+增
+AI
+搜
+尋
+結
+果
+ 
+st
+
+-->
+
+
+<dl class="AdvancedAISearch">
+	<!---------------------------------------- ↖ 資料載入完成後改成"true" -->
+	<dt>AI 摘要</dt>
+	<dd>
+		<script src="js/lottie-player.js"></script>
+		<lottie-player class="lottie" src="js/AdvancedAISearchLoading.json" speed="1" autoplay loop></lottie-player>
+		<div>
+
+<!-- test -->
+<p>
+挑選鳳梨可以從外觀、色澤、香味、重量和聲音等多方面著手。 選擇中小型果實，外型結實飽滿呈圓筒狀，果皮金黃帶綠（視季節而定），果目平展且聞起來有濃郁香氣者為佳。 輕彈果實時，發出清響的「鼓聲果」肉質細緻，而沉悶的「肉聲果」則水分較多且纖維較粗。
+</p>
+<strong>外觀與大小</strong>
+<ul>
+	<li><strong>大小與形狀：</strong>挑選1.2-1.8公斤（2-3台斤）的中小型果，果實結實飽滿，呈圓筒狀或短圓筒狀。</li>
+	<li><strong>果目：</strong>果目要大且平展，無裂縫及碰傷，表示品質較好。</li>
+	<li><strong>冠芽與果柄：</strong>冠芽葉片應大小適中且翠綠，沒有枯黃或發黑；果柄切口應小且新鮮。</li>
+</ul>
+<strong>色澤與香味</strong>
+<ul>
+	<li><strong>色澤：</strong>果皮亮澤，呈金黃帶綠，成熟度依季節而異。 春果可選轉黃 2/3 以上，夏果則轉黃 1/3至2/3 即可。</li>
+	<li><strong>香味：</strong>鳳梨底部應散發出自然甜美的香氣，若有濃郁的香味代表已成熟。</li>
+</ul>
+<strong>重量與聲音</strong>
+<ul>
+	<li><strong>重量：</strong>拿起來有沉甸甸的重量感，表示水分充足。</li>
+</ul>
+<strong>總結</strong>
+<ul><li><strong>選購技巧：</strong>選擇重量適中、外形飽滿、果皮金黃帶綠、底部散發香氣、且輕彈時發出清脆「鼓聲」的鳳梨。 </li></ul>
+<!-- test -->
+
+		</div>
+		<button class="ShowHiddenMore">
+			<span>顯示較少</span>
+			<span>顯示更多</span>
+		</button>
+	</dd>
+	<dd>
+
+		<!-- 從 https://kmweb.moa.gov.tw/knowledge_view.php?id=19580 偷過來的 -->
+
+	</dd>
+</dl>
+<script>
+	const AdvancedAISearch = document.querySelector('.AdvancedAISearch');
+	const topmenu = document.querySelector('.topmenu');
+	window.scrollTo(0, 0);
+	window.addEventListener('load', () => {
+		if (AdvancedAISearch) {
+			const top = AdvancedAISearch.offsetTop;
+			const topmenuH = topmenu.clientHeight;
+			setTimeout(() => {
+				window.scrollTo({
+					top: (window.innerWidth < 901) ? top : top - topmenuH,
+					behavior: 'smooth'
+				});
+			}, 100);
+		}
+	})
+	const ShowHiddenMore = AdvancedAISearch.querySelector('.ShowHiddenMore');
+	ShowHiddenMore.addEventListener('click',()=> AdvancedAISearch.dataset.more = !( AdvancedAISearch.dataset.more === 'true'));
+
+	/* 測試可刪 -> */ setTimeout(()=>{ AdvancedAISearch.dataset.complete = true; }, 3000);
+
+</script>
+
+
+<!-- 
+
+25
+10
+30
+
+SH
+
+新
+增
+AI
+搜
+尋
+結
+果
+ 
+ed 
+
+-->
+
+						<div class="titlebox flex01"><div class="leftbox"><h2 class="titletxt">查詢條件設定</h2></div></div>
+						<!-- 相關搜尋 -->
+						<div class="betaSearch_related" style="display:none;"><h3 class="title">相關搜尋</h3><ul class="item_list"></ul></div>
+						<!-- 搜尋結果 -->
+						<div class="betaSearch_result" style="">
+							
+								<table class="table table-bordered">
+									<thead class="table-success align-middle text-center">
+										<tr>
+											<th scope="col" style="width: 50px;">
+												<input class="form-check-input" type="checkbox" id="selectAll" />
+												<label for="selectAll" class="form-check-label">全選</label>
+											</th>
+											<th scope="col">文件</th>
+											<th scope="col" style="width: 150px;">建立時間</th>
+											<th scope="col" style="width: 100px;">異動者</th>
+											<th scope="col" style="width: 100px;">關聯度</th>
+											<th scope="col" style="width: 100px;">異動時間</th>
+											<th scope="col" style="width: 80px;">點閱數</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>
+												<input class="form-check-input" type="checkbox" />
+											</td>
+											<td>
+												<strong>1. <a href="#">鳳梨香甜正當時 臺南區農改場教您挑選和食用</a></strong>
+												<span class="badge bg-secondary badge-custom">推廣文章</span>
+												<a href="#" class="small text-decoration-none">秋行軍蟲</a>
+												<br />
+												鳳梨營養好吃，含有豐富維生素、礦物質、膳食纖維及鳳梨酵素等，既健康又助消化。鳳梨挑選指南 鳳梨食用指南 ...
+											</td>
+											<td class="text-center">2022-03-10<br />14:33:31</td>
+											<td class="text-center">
+												<a href="#" class="text-info text-decoration-none">許涵鈞</a>
+											</td>
+											<td></td>
+											<td></td>			
+											<td class="text-center">
+												887<br />
+												<span class="highlight-text">未閱讀</span>
+											</td>
+										</tr>
+										<tr class="table-warning-row">
+											<td>
+												<input class="form-check-input" type="checkbox" />
+											</td>
+											<td>
+												<strong>2. <a href="#">鳳梨酸甜好滋味 挑選秘訣大公開</a></strong>
+												<span class="badge bg-secondary badge-custom">推廣文章</span>
+												<a href="#" class="small text-decoration-none">鳳梨</a>
+												<br />
+												的健康零嘴。金黃飄香的鼓聲果，肉質細緻，甜度及風味均佳，是購買的首選 鳳梨挑選指南 ...
+											</td>
+											<td class="text-center">2021-04-01<br />08:18:08</td>
+											<td class="text-center">
+												<a href="#" class="text-info text-decoration-none">許涵鈞</a>
+											</td>
+											<td></td>
+											<td></td>
+											<td class="text-center">
+												2773<br />
+												<span class="highlight-text">未閱讀</span>
+											</td>
+										</tr>
+										<tr>
+											<td>
+												<input class="form-check-input" type="checkbox" />
+											</td>
+											<td>
+												<strong>3. <a href="#">優質鳳梨銷售暢旺 消費者嚐鮮正是時候</a></strong>
+												<span class="badge bg-secondary badge-custom">新聞</span>
+												<a href="#" class="small text-decoration-none">農產品</a>
+												<br />
+												月30日臺北果菜市場金鑽鳳梨平均每公斤交易價格29.6元，較去年同期18.6元，增加59.2%。 鳳梨挑選小訣竅 請消費者多多選購 農糧署表示，鳳梨目前正值產季，消費者可趁鮮品嚐，選購鳳梨時可參...
+											</td>
+											<td class="text-center">2019-05-30<br />16:33:05</td>
+											<td class="text-center">
+												<a href="#" class="text-info text-decoration-none">KM系統管理員</a>
+											</td>
+											<td></td>
+											<td></td>
+											<td class="text-center">
+												0<br />
+												<span class="highlight-text">未閱讀</span>
+											</td>
+										</tr>
+									</tbody>
+								</table>
+							<div class="page_group"><div class="page_list"><a id="page_1" class="active" href="javascript:void(0)">1</a><a id="page_2" href="javascript:void(0)">2</a><a id="page_3" href="javascript:void(0)">3</a><a id="page_4" href="javascript:void(0)">4</a><a id="page_5" href="javascript:void(0)">5</a><a id="page_6" href="javascript:void(0)">6</a><a id="page_7" href="javascript:void(0)">7</a><a id="page_8" href="javascript:void(0)">8</a><a id="page_9" href="javascript:void(0)">9</a><a id="page_10" href="javascript:void(0)">10</a><a id="page_11" href="javascript:void(0)">11</a><a id="page_12" href="javascript:void(0)">12</a><a id="page_13" href="javascript:void(0)">13</a><a id="page_14" href="javascript:void(0)">14</a><a id="page_15" href="javascript:void(0)">15</a><a id="page_16" href="javascript:void(0)">16</a><a id="page_17" href="javascript:void(0)">17</a><a id="page_18" href="javascript:void(0)">18</a><a id="page_19" href="javascript:void(0)">19</a><a id="page_20" href="javascript:void(0)">20</a><a id="page_2" class="next" href="javascript:void(0)"></a></div></div></div>
+					</section>
+				</main>
+				<!-- InstanceEndEditable -->
+				<div class="bggreen4"><div class="collapseTop js--collapseTop"><button class="btnstyle03 js--collapsebutton" role="button" aria-expanded="false" aria-controls="collA"><span class="d-ib icon" data-icon="+">網站單元</span></button></div><div class="collapseItem d-n" id="collA"><div class="gridrow _wrap _nobgc sitetotal"><div class="gridcol _4"><ul class="clear_ul ulstyle02"><li><a href="/theme_list.php?theme=subject_list_view" title="農業主題館" target="_self"><strong>農業主題館</strong></a></li><li><a href="/redirect_link.php?theme=web_structure&id=2" title="農業知識家" target="_self"><strong>農業知識家</strong></a></li><li><a href="/redirect_link.php?theme=web_structure&id=3" title="農業知識庫" target="_self"><strong>農業知識庫</strong></a></li></ul></div><div class="gridcol _4"><ul class="clear_ul ulstyle02"><li><strong>圖鑑知識</strong></li><li><a href="/ws.php?id=5" title="植物圖鑑" target="_self">植物圖鑑</a></li><li><a href="/ws.php?id=6" title="蝴蝶圖鑑" target="_self">蝴蝶圖鑑</a></li><li><a href="/ws.php?id=7" title="農業害蟲圖鑑" target="_self">農業害蟲圖鑑</a></li><li><a href="/ws.php?id=355" title="鳥類圖鑑" target="_self">鳥類圖鑑</a></li><li><a href="/ws.php?id=379" title="魚類圖鑑" target="_self">魚類圖鑑</a></li></ul></div><div class="gridcol _4"><ul class="clear_ul ulstyle02"><li><strong>圖書影音</strong></li><li><a href="/ws.php?id=10" title="農業圖書" target="_self">農業圖書</a></li><li><a href="/theme_list.php?theme=video" title="影音專區" target="_self">影音專區</a></li></ul></div><div class="gridcol _4"><ul class="clear_ul ulstyle02"><li><strong>農博萬象</strong></li><li><a href="/ws.php?id=13" title="農學報導" target="_self">農學報導</a></li><li><a href="/theme_list.php?theme=pedia&sub_theme=km" title="農業小百科" target="_self">農業小百科</a></li><li><a href="/ws.php?id=15" title="都市農耕專區" target="_self">都市農耕專區</a></li><li><a href="/ws.php?id=23" title="百年農業發展史" target="_self">百年農業發展史</a></li><li><a href="/ws.php?id=29" title="學習推薦" target="_self">學習推薦</a></li><li><a href="/theme_list.php?theme=related_link" title="相關網站" target="_self">相關網站</a></li></ul></div><div class="gridcol _4"><ul class="clear_ul ulstyle02"><li><a href="/theme_list.php?theme=production_map" title="農漁生產地圖" target="_self"><strong>農漁生產地圖</strong></a></li></ul></div><div class="gridcol _4"><ul class="clear_ul ulstyle02"><li><strong>農業懶人包</strong></li><li><a href="/theme_list.php?theme=event_20200413_design&sub_theme=kmweb" title="知識圖卡" target="_self">知識圖卡</a></li><li><a href="/theme_list.php?theme=event_voice_view" title="好識會發聲" target="_self">好識會發聲</a></li><li><a href="/theme_list.php?theme=farmer_video" title="好農開麥拉" target="_self">好農開麥拉</a></li></ul></div></div></div></div>
+			</article>
+		</div>
+	</div>
+	<div class="gototopBox js--gototopBox"><button class="clear_btn gototop js--gototop">Top</button></div>
+	<!-- JS -->
+	<script src="js/jquery.js"></script><script src="js/jquery.colorbox.js"></script><script src="js/owl.carousel.min.js"></script><script src="js/general.js"></script><script src="js/kmweb.js"></script><script src="https://apis.google.com/js/api:client.js"></script><script>var printFriendly='';var page_url='https%3A%2F%2Fkmweb.moa.gov.tw%2Fsearch_wg.php%3Fq%3D%26s_type%3Dadvanced';var page_title='農業知識入口網';</script>
+	<!-- InstanceBeginEditable name="EditRegion3" -->
+	<style>.cse .gsc-control-cse, .gsc-control-cse{background-color: transparent;border: 0;font-size: 100%;padding: 0;font-family: "SegoeLight", "Segoe UI Light", Segoe, Arial, Verdana, "微軟正黑體", "Microsoft JhengHei";}.gsc-search-box{font-size: 100%;}.gsc-search-box td.gsc-input{width: 100%;display: -webkit-box;display: -ms-flexbox;display: flex;-ms-flex-wrap: wrap;flex-wrap: wrap;align-items: center;padding: 0 !important;}.gsc-input-box{border: 4px var(--color1) solid;border-radius: 3em;padding: 0;margin: 0.5em 1em 0.5em 0;-webkit-box-flex: 1;-ms-flex-positive: 1;flex-grow: 1;}.gsib_a{padding: 0;}.gsib_a input.gsc-input{font-size: 135%;padding: 0.4em 0.5em 0.4em 1em !important;background-position: center left 1em !important;border-radius: 3em;box-sizing: border-box;}.gsc-search-button-v2{font-size: 100%;margin-right: 0.1em;padding: 0.6em 0.7em 0.4em;background-color: transparent;border-radius: 50%;border: 0;cursor: pointer;-webkit-transition:.25s;transition:.25s;}.gsc-search-button-v2:hover{background-color: rgba(0,0,0,.1);}.gsc-search-button-v2 svg{width: 25px;height: 25px;fill: #000;}.gsst_a{padding: 0;}.gsst_a .gscb_a{color: var(--color1);font-weight: bold;}.gsst_a .gscb_a:hover{color: var(--color1hover);}.gsc-control-cse .gs-spelling, .gsc-control-cse .gs-result .gs-title, .gsc-control-cse .gs-result .gs-title *{color: #000;text-decoration: none;font-size: 100%;padding-bottom: 0.1em;}.gsc-control-cse .gs-result a.gs-title:hover, .gsc-control-cse .gs-result a.gs-title:hover *{color: var(--color1);text-decoration: underline;}.gridrow.listgroupE .gridcol .txtbox .title:hover,.gridrow.listgroupE .gridcol .txtbox .title:focus,.gridrow.listgroupE .gridcol .txtbox .title:active{color: var(--color1);text-decoration: underline}.gsc-results{width: 100%}.gs-webResult div.gs-visibleUrl-long, .gs-promotion div.gs-visibleUrl-long{font-size: 75%;color: #999;padding-bottom: 0.3em}.gsc-tabsArea{border: 0;overflow-x: auto;overflow-y: hidden;white-space: nowrap;border-radius: 8px 8px 0 0}.gsc-tabHeader, .gsc-tabHeader.gsc-tabhInactive{color: #fff;font-size: 80%;line-height: 200%;padding: 0.3em 0;font-weight: normal;width: 50%;border: none;border-radius: 0;background: var(--color1)}.gsc-tabHeader.gsc-tabhActive{background-color: #fff;color: #000;border-bottom: 0;background: #fff}.gsc-results-wrapper-visible{background-color: #fff;border-radius: 8px}.gsc-result-info{padding: 0.4em 0;font-size: 80%}.gsc-orderby-label{padding: 0;font-size: 80%;vertical-align: middle}.gsc-resultsbox-visible ,.gsc-above-wrapper-area{padding: .5em 1em}.gsc-tabData.gsc-tabdActive{display: -webkit-flex;display: -moz-flex;display: -ms-flex;display: -o-flex;display: flex}.gsc-webResult.gsc-result{padding: 0.8em 0;border-bottom: 1px solid #e9e9e9}.gsc-webResult.gsc-result:hover{border-bottom: 1px solid #e9e9e9}.gcsc-branding *, .gcsc-find-more-on-google *{font-size: 70%}.gsc-results .gsc-cursor-box .gsc-cursor-current-page{color: var(--color1)}.gcsc-find-more-on-google *{color: var(--color1);fill: var(--color1)}.gsc-results .gsc-cursor-box{text-align: center;margin: .5em 0}.gsc-control-cse .gsc-table-result{font-family: "SegoeLight", "Segoe UI Light", Segoe, Arial, Verdana, "微軟正黑體", "Microsoft JhengHei";font-size: 80%}</style><script>const mySearchStartingCallback=function(gname,query){$.post('/jquery_act.php',{ type: 'search_keyword_log', keyword: query})};window.__gcse || (window.__gcse={});window.__gcse.searchCallbacks={web:{starting: mySearchStartingCallback,},};$(window).on('load',function(){$('select[name="s_type"]').on('change',function(){$('[name="q"]').val($('#gsc-i-id1').val());$('form[name="search_type_form"]').submit()});$('td.gsc-search-button').detach().appendTo('.gstl_50.gsc-input tr');var button='<div><input type="button" class="btn_advanced" value="進階搜尋" onclick="javascript:location.href=\'search_wg.php?q=&s_type=advanced\'"></div>';$('.gsc-input-box').after(button);$('form[name="advanced_form"]').submit(function(e){e.preventDefault();var url='jquery_act.php';var formData=new FormData($(this)[0]);formData.append('type','advanced_search');$.ajax({type: 'POST',url: url,cache: false,contentType: false,processData: false,data: formData,success: function(data){var result=JSON.parse(data);if( result ){result.now_page=parseInt(result.now_page);$('.total_num').text(result.total_num);$('.list_group').empty();$('.page_list').empty();$('select[name="theme"]').empty();if( result.list ){var html='';result.list.forEach(function(val){html +='<li class="item"><figure class="left">';html +='<figcaption class="title"><a href="' + val.link + '" target="_blank">' + val.name + '</a></figcaption>';html +='<p class="description">' + val.context + '</p></figure>';html +='<table class="right"><tbody>';html +='<tr><th>關聯度：</th><td>' + val.similarity + '%</td></tr>';html +='<tr><th>類型：</th><td>' + val.category + '</td></tr>';html +='<tr><th>來源：</th><td>' + val.theme_name + '</td></tr>';html +='</tbody></table></li>';});$('.list_group').append(html);}var pagehtml='';if( result.now_page >1 ){pagehtml +='<a id="page_' + ( result.now_page - 1 ) + '" class="prev" href="javascript:void(0)"></a>';}for( let i=1;i<=result.total_page;i++ ){pagehtml +='<a id="page_' + i + '"' + ( ( result.now_page==i ) ? ' class="active"' : '' ) + ' href="javascript:void(0)">' + i + '</a>';}if( result.now_page < result.total_page ){pagehtml +='<a id="page_' + ( result.now_page + 1 ) + '" class="next" href="javascript:void(0)"></a>';}$('.page_list').append(pagehtml);var themehtml='<option value="">所有單元類型</option>';if( result.theme ){result.theme.forEach(function(val){themehtml +='<option value="' + val.theme + '"' + val.selected + '>' + val.name + '</option>';});}$('select[name="theme"]').append(themehtml);$('.select_group').show();$('.betaSearch_result').show();if( $(window).scrollTop() >0 ){var n=$('.betaSearch_tool').offset().top - 100;$('html,body').stop(true,false).animate({ scrollTop:n},'linear');}}else{$('.select_group').hide();$('.betaSearch_result').hide();}}});$('input[name="page"]').val('');$('input[name="second"]').val('');});$('select[name="theme"],select[name="category"]').on('change',function(){$('input[name="second"]').val('Y');$('form[name="advanced_form"]').submit();if( $(this).val() !='' ){$(this).css('font-weight','bold');}else{$(this).css('font-weight','normal');}});$('.page_list').on('click','a',function(){$('input[name="page"]').val($(this).attr('id').replace('page_',''));$('input[name="second"]').val('Y');$('form[name="advanced_form"]').submit();});$('.jq_slidetoggleGroup').each(function(){var $this=$(this),btn=$this.find('.jq_slidetogglBtn'),content=$this.find('.jq_slidetoggleContent'),date1=$this.find('input[name="date1"]'),date2=$this.find('input[name="date2"]'),submit=$this.find('input[value="送出"]'),empty=$this.find('input[value="清除"]');$this.on('click', [btn, content], function(e){e.stopPropagation();});btn.on('click',function(){content.slideToggle(0);});$('body').on('click', function(){content.slideUp(0);});submit.on('click', function(){if( !( date1.val() || date2.val() ) ){return false;}var s_date=date1.val();var e_date=date2.val();if( date1.val() && date2.val() && date1.val() >date2.val() ){s_date=date2.val();e_date=date1.val();}var txt=s_date + ' ~ ' + e_date;btn.text(txt).css('font-weight','bold');content.slideUp(0);$('input[name="second"]').val('Y');});empty.on('click', function(){date1.val('');date2.val('');btn.text('不限時間').css('font-weight','normal');content.slideUp(0);$('input[name="second"]').val('Y');});});});</script>
+	<footer class="footer"><span class="txt">Copyright © MOA All Rights Reserved. Powered by 農業知識管理網絡系統</span></footer>
+	<script src="js/bootstrap.bundle.min.js"></script>
+	<script>
+		const selectAllBox = document.getElementById('selectAll');
+		const checkBoxs = document.querySelectorAll('td input[type="checkbox"]');
+
+		selectAllBox.addEventListener('change', function() {
+			checkBoxs.forEach(checkbox => {
+				console.log("click")
+				checkbox.checked = this.checked;
+			});
+		});
+
+		checkBoxs.forEach( (checkbox)=>{
+			checkbox.addEventListener('change', () => {
+				const allChecked = Array.from(checkBoxs).every(cb=>cb.checked);
+
+				selectAllBox.checked = allChecked;
+				selectAllBox.indeterminate = false;
+			})
+		} )
+	</script>
+</body>
